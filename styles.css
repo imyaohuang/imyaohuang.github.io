@@ -112,8 +112,7 @@ h3 {
 }
 
 .site-header__inner,
-.page-shell,
-.site-footer__inner {
+.page-shell {
   width: min(calc(100% - 2.5rem), var(--content-width));
   margin-inline: auto;
 }
@@ -374,16 +373,6 @@ h3 {
   margin-top: 2.75rem;
 }
 
-.site-footer {
-  border-top: 1px solid var(--color-rule);
-}
-
-.site-footer__inner {
-  padding-block: 1.5rem 2rem;
-  color: var(--color-muted);
-  font-size: 0.9rem;
-}
-
 @media (max-width: 42rem) {
   body {
     font-size: 1rem;
@@ -428,7 +417,6 @@ h3 {
   }
 
   .site-header,
-  .site-footer,
   .research-list,
   .research-item {
     border-color: #bbb;
